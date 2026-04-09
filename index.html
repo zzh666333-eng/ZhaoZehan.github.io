@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zehan Zhao | Data Science & AI Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="container">
+            <h1>Zehan Zhao|赵泽翰</h1>
+            <p class="headline">Aspiring Data Analyst & Machine Learning Engineer</p>
+            <div class="tags">
+                <span>Python</span> <span>SQL</span> <span>Computer Vision</span> <span>Big Data Analytics</span> <span>Data visualization</span> <span>Machine learning</span> <span>Agentic RAG</span>
+            </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about" class="section">
+            <h2 class="circle-title">About Me</h2>
+            <div class="content">
+                <p>I am a graduate student majoring in Data Science at Lingnan University. I focus on building data-driven systems and optimizing machine learning pipelines I have over a year of experience in HIS system implementation and medical data analysis. I am skilled in using data analysis to solve complex business problems and medical challenges, bridging the gap between artificial intelligence technology capabilities and business solutions</p>
+                <p><strong>Education:</strong> Lingnan University | M.Sc. in Computer Technology | Expected Nov 2026</p>
+                <p><strong>Advantage</strong></p>
+                <ul class="strength-list">
+                    <li>Core focus on Deep Learning, Statistical Modeling, and Big Data Analytics.</li>
+                    <li>Experienced in end-to-end project deployment and database optimization.</li>
+                    <li>Familiar with LLM orchestration, prompt engineering, and automated data synthesis.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="experience" class="section">
+          <h2 class="circle-title">Work Experience</h2>
+          <div class="experience-container">
+            <div class="exp-item">
+              <div class="exp-header">
+                <h3>Chongqing Winning Health Technology Co., Ltd.</h3>
+                <span class="exp-date">2023.06 - 2024.07</span>
+              </div>
+              <p class="exp-role">System Implementation & Data Analyst</p>
+              <ul>
+                 <li>Deployed HIS medical information systems independently in Linux environments, covering 10+ business modules.</li>
+                 <li>Designed EMR database architectures with 15+ core tables, optimizing data models using foreign key relationships.</li>
+                 <li>Developed Shell and Python automation scripts, reducing system deployment time from 5 days to 1.5 days.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="circle-title">Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Data Science</h3>
+                    <p>Python Python (Pandas,NumPy,SciPy,Statsmodels), SQL(PostgreSQL,MySQL,BigQuery,window function), ETL, R(tidyverse),Excel,Bash</p>
+                </div>
+                <div class="skill-card">
+                    <h3>AI & ML</h3>
+                    <p>A/B testing (Optimized), statistical analysis (hypothesis testing, efficacy analysis), user segmentation, causal inference (double difference, propensity score matching, boosting model, synthetic control method, dual machine learning), Computer Vision (ResNet, U-net,Attention Mechanisms), NLP,Supervised learning (linear regression, logistic regression, tree based models), unsupervised learning (K-Means, principal component analysis), natural language processing (TF-IDF)</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Engineering</h3>
+                    <p>FastAPI, Tableau,Power BI(DAX,Power Query),Looker,Python(Seaborn,Plotly),Data synthesis (prompt engineering),Excel, Cloud Run</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="circle-title">Featured Projects</h2>
+            
+            <div class="project-card group-project">
+                <div class="badge">Group Project</div>
+                <h3>Skin Lesion Classification System (Computer Vision)</h3>
+                <p><strong>Problem:</strong> Improving early detection of skin cancer using automated image analysis.</p>
+                <p><strong>Approach:</strong> Developed a ResNet18-based model integrated with <strong>SEBlock (Attention Mechanism)</strong>. Built a full-stack demo using <strong>FastAPI</strong>.</p>
+                <p><strong>Personal Contribution:</strong> Designed the core model architecture, implemented the training pipeline, and integrated Grad-CAM for model explainability.</p>
+                <p><strong>Outcome:</strong> Achieved high classification accuracy across 7 disease categories on the HAM10000 dataset.</p>
+                <img src="skin_result.png" alt="Skin Lesion Analysis Result">
+            </div>
+
+            <div class="project-card">
+                <h3>Yelp Comprehensive Business Intelligence Analysis</h3>
+                <p><strong>Problem:</strong> Identifying root causes for customer churn and optimizing database performance for large-scale datasets (1.32M users).</p>
+                <p><strong>Approach:</strong> Built ETL pipelines and optimized MySQL using a <strong>Star Schema</strong> (reducing response time by 60%). Applied <strong>Cohort Analysis</strong> to identify churn patterns among "Elite" users.</p>
+                <p><strong>Outcome:</strong> Identified key growth drivers for high-value merchants and developed a BI dashboard for data-driven operational strategy.</p>
+                <img src="yelp_result.png" alt="Yelp Analysis Insight">
+            </div>
+
+            <div class="project-card">
+                <h3>RFM Customer Value Segmentation</h3>
+                <p><strong>Problem:</strong> Inefficient marketing spend due to lack of customer differentiation.</p>
+                <p><strong>Approach:</strong> Performed K-Means clustering on Recency, Frequency, and Monetary metrics using Python.</p>
+                <p><strong>Outcome:</strong> Segmented users into 8 categories, enabling personalized marketing strategies and improving budget efficiency.</p>
+                <img src="rfm_result.png" alt="RFM Analysis Result">
+            </div>
+
+            <div class="project-card">
+                <h3>Mobile Game Retention A/B Test</h3>
+                <p><strong>Problem:</strong> Validating the impact of difficulty gates on player long-term retention.</p>
+                <p><strong>Approach:</strong> Conducted statistical hypothesis testing and <strong>Bootstrap resampling</strong> for over 90,000 players.</p>
+                <p><strong>Outcome:</strong> Discovered a 2.5% significant lift in 7-day retention, providing clear evidence for game level design.</p>
+                <img src="ab_test_plot.png" alt="A/B Test Result">
+            </div>
+        </section>
+
+        <section id="resume" class="section">
+            <h2 class="circle-title">Resume & Contact</h2>
+            <div class="contact-box">
+                <p>Interested in my work? Feel free to download my CV or reach out!</p>
+                <div class="btn-group">
+                    <a href="Resume_Zehan_Zhao" class="btn primary">Download CV (PDF)</a>
+                    <a href="mailto:1817824822@qq.com" class="btn secondary">Email Me</a>
+                </div>
+                <p class="contact-info">Tel: +86 15826361262 | GitHub: https://github.com/zzh666333-eng</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Zehan Zhao | Powered by GitHub Pages</p>
+    </footer>
+</body>
+</html>
